@@ -1,0 +1,6 @@
+{
+  "task_name": "voice-processor",
+  "implementor": "lv",
+  "needed_mcp_servers": ["bench-tasks-mcp"],
+  "needed_local_tools": ["claim_done"]
+}
